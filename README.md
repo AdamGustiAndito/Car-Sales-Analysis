@@ -25,8 +25,8 @@ Proyek ini bertujuan untuk menyelidiki dan menentukan faktor-faktor utama yang m
    Merangkum temuan utama mengenai faktor paling dominan yang memengaruhi harga kendaraan pada masing-masing segmen populer.
 
 ## 📂 File Repository
-- 📁 `Dataset` → Dataset yang digunakan (`vehicles_us.csv`)
-- 📁 `Notebook` → Jupyter Notebook berisi kode pembersihan data, visualisasi, dan analisis lengkap
+- 📁 [Dataset](https://github.com/AdamGustiAndito/Car-Sales-Analysis/blob/main/Car%20Sales%20Analysis.ipynb) → Dataset yang digunakan (`vehicles_us.csv`)
+- 📁 [Notebook](https://github.com/AdamGustiAndito/Car-Sales-Analysis/blob/main/Car%20Sales%20Analysis.ipynb) → Jupyter Notebook berisi kode pembersihan data, visualisasi, dan analisis lengkap
 
 ## 📌 Teknologi yang Digunakan
 - **Python** (Pandas, NumPy, Matplotlib, Seaborn)
